@@ -1,0 +1,26 @@
+MÁQUINA: a^n b^n
+Acepta n letras a seguidas de exactamente n letras b (n >= 0).
+
+Escribe (o copia y pega) estas líneas, una por cada pregunta del programa.
+La línea vacía después del alfabeto de cinta es para el símbolo blanco (Enter = _).
+-----------------------------------------------------------------
+q0,q1,q2,q3,q4
+a,b
+a,b,X,Y,_
+
+q0
+q4
+q0,a,q1,X,R
+q0,Y,q3,Y,R
+q0,_,q4,_,S
+q1,a,q1,a,R
+q1,Y,q1,Y,R
+q1,b,q2,Y,L
+q2,a,q2,a,L
+q2,Y,q2,Y,L
+q2,X,q0,X,R
+q3,Y,q3,Y,R
+q3,_,q4,_,S
+fin
+-----------------------------------------------------------------
+Palabras de prueba: aabb (ACEPTADA, salida XXYY), aab (RECHAZADA), Enter = vacía (ACEPTADA)

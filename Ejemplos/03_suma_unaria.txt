@@ -1,0 +1,22 @@
+MÁQUINA: Suma unaria
+Calcula n + m en unario. La salida es el contenido final de la cinta.
+
+Escribe (o copia y pega) estas líneas, una por cada pregunta del programa.
+La línea vacía después del alfabeto de cinta es para el símbolo blanco (Enter = _).
+-----------------------------------------------------------------
+q0,q1,q2,q3,qf
+1,+
+1,+,_
+
+q0
+qf
+q0,1,q0,1,R
+q0,+,q1,1,R
+q1,1,q1,1,R
+q1,_,q2,_,L
+q2,1,q3,_,L
+q3,1,q3,1,L
+q3,_,qf,_,R
+fin
+-----------------------------------------------------------------
+Palabras de prueba: 11+111 (ACEPTADA, salida 11111), 111 (RECHAZADA)

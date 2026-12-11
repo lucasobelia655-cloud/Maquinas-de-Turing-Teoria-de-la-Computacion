@@ -1,0 +1,26 @@
+SIMULADOR DE MÁQUINAS DE TURING (Java, consola) - Proyecto Unidad 5, Teoría de la Computación (UADY Tizimín)
+
+REQUISITO:
+  Java 11 o superior. Para comprobarlo, en una terminal: java -version
+  Si no lo tienes: https://adoptium.net (Temurin 17 o 21, gratuito).
+
+EJECUTAR EN WINDOWS:
+  Doble clic en ejecutar.bat  (abre la consola con acentos correctos y ejecuta el programa)
+  o, en una terminal dentro de esta carpeta:  java -jar MaquinaTuring.jar
+
+EJECUTAR EN LINUX / macOS:
+  java -jar MaquinaTuring.jar
+
+COMPILAR DESDE EL CÓDIGO FUENTE (carpeta Codigo_fuente, requiere JDK):
+  javac Main.java MT.java
+  java Main
+  También se puede abrir en NetBeans, IntelliJ IDEA o VS Code y ejecutar la clase Main.
+
+CÓMO SE USA:
+  El programa muestra primero las instrucciones y después pide, por teclado:
+  estados, alfabeto de entrada, alfabeto de cinta, blanco, estado inicial, estados de aceptación
+  y las transiciones (estado,lee,nuevoEstado,escribe,movimiento), terminando con "fin".
+  La carpeta Ejemplos tiene 5 máquinas listas para escribir o copiar y pegar.
+
+ENLACE AL REPOSITORIO / CARPETA COMPARTIDA:
+  (pegar aquí el enlace)

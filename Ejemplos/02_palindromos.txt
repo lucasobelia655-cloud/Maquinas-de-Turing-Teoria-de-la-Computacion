@@ -1,0 +1,31 @@
+MÁQUINA: Palíndromos
+Acepta las palabras sobre {a, b} que se leen igual al derecho y al revés.
+
+Escribe (o copia y pega) estas líneas, una por cada pregunta del programa.
+La línea vacía después del alfabeto de cinta es para el símbolo blanco (Enter = _).
+-----------------------------------------------------------------
+q0,q1,q2,q3,q4,q5,qa
+a,b
+a,b,_
+
+q0
+qa
+q0,a,q1,_,R
+q0,b,q2,_,R
+q0,_,qa,_,S
+q1,a,q1,a,R
+q1,b,q1,b,R
+q1,_,q3,_,L
+q2,a,q2,a,R
+q2,b,q2,b,R
+q2,_,q4,_,L
+q3,a,q5,_,L
+q3,_,qa,_,S
+q4,b,q5,_,L
+q4,_,qa,_,S
+q5,a,q5,a,L
+q5,b,q5,b,L
+q5,_,q0,_,R
+fin
+-----------------------------------------------------------------
+Palabras de prueba: abba (ACEPTADA), aba (ACEPTADA), ab (RECHAZADA)

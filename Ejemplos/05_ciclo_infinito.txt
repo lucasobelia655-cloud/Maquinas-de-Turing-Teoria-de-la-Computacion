@@ -1,0 +1,22 @@
+MÁQUINA: Ciclo infinito
+Acepta palabras que inician con a; con b entra en un ciclo infinito.
+
+Escribe (o copia y pega) estas líneas, una por cada pregunta del programa.
+La línea vacía después del alfabeto de cinta es para el símbolo blanco (Enter = _).
+-----------------------------------------------------------------
+q0,q1,q2,qa
+a,b
+a,b,_
+
+q0
+qa
+q0,a,qa,a,S
+q0,b,q1,b,R
+q1,a,q1,a,R
+q1,b,q1,b,R
+q1,_,q2,_,L
+q2,a,q1,a,R
+q2,b,q1,b,R
+fin
+-----------------------------------------------------------------
+Palabras de prueba: ab (ACEPTADA), ba (RECHAZADA por el límite de 1000 pasos)
