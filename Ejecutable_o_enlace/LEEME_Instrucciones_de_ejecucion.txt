@@ -23,4 +23,4 @@ CÓMO SE USA:
   La carpeta Ejemplos tiene 5 máquinas listas para escribir o copiar y pegar.
 
 ENLACE AL REPOSITORIO / CARPETA COMPARTIDA:
-  (pegar aquí el enlace)
+  https://github.com/lucasobelia655-cloud/Maquinas-de-Turing-Teoria-de-la-Computacion/tree/main
