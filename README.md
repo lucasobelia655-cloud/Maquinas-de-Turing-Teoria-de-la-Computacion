@@ -9,7 +9,7 @@
 [![Ejemplos](https://img.shields.io/badge/Máquinas-Ejemplos-green?style=for-the-badge&logo=github)](https://github.com/lucasobelia655-cloud/Maquinas-de-Turing-Teoria-de-la-Computacion/tree/main/Ejemplos)
 [![Descargar todo](https://img.shields.io/badge/Descargar_todo-ZIP-lightgrey?style=for-the-badge&logo=github)](https://github.com/lucasobelia655-cloud/Maquinas-de-Turing-Teoria-de-la-Computacion/archive/refs/heads/main.zip)
 
-Al presionar sobre el botón del documento donde se encuentra el link de nuestro vídeo en automático se descargará el archivo entre sus "Descargas" para que usted pueda presionar el vínculo del link a nuestro vídeo y esperamos que tenga la mejor experiencia con nuestro trabajo.
+Al presionar sobre el botón del documento donde se encuentra el link de nuestro vídeo en automático se descargará el archivo entre sus "Descargas" para que usted pueda presionar el vínculo del link a nuestro vídeo, esperamos que tenga la mejor experiencia con nuestro trabajo.
 
 Simulador de **Máquinas de Turing deterministas de una cinta**, desarrollado en Java para la Unidad 5 de la asignatura **Teoría de la Computación** de la Licenciatura en Ingeniería de Software, UADY Tizimín.
 
