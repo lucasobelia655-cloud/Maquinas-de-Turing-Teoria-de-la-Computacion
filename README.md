@@ -1,6 +1,13 @@
 # Simulador de Máquinas de Turing
 
+[![Ver video en YouTube](https://img.shields.io/badge/Ver_video-YouTube-red?style=for-the-badge&logo=youtube)](https://youtu.be/hwbZ3_vXq3k)
+[![Link del video PDF](https://img.shields.io/badge/Link_del_video-PDF-red?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lucasobelia655-cloud/Maquinas-de-Turing-Teoria-de-la-Computacion/raw/main/Video/Link%20del%20video_Ceballos_Huerta.pdf)
+[![Documentación](https://img.shields.io/badge/Documentación-Carpeta-blue?style=for-the-badge&logo=readthedocs)](https://github.com/lucasobelia655-cloud/Maquinas-de-Turing-Teoria-de-la-Computacion/tree/main/Documentacion)
 
+[![Descargar ejecutable](https://img.shields.io/badge/Descargar-MaquinaTuring.jar-orange?style=for-the-badge&logo=openjdk)](https://github.com/lucasobelia655-cloud/Maquinas-de-Turing-Teoria-de-la-Computacion/raw/main/Ejecutable_o_enlace/MaquinaTuring.jar)
+[![Código fuente](https://img.shields.io/badge/Código-Fuente-green?style=for-the-badge&logo=github)](https://github.com/lucasobelia655-cloud/Maquinas-de-Turing-Teoria-de-la-Computacion/tree/main/Codigo_fuente)
+[![Ejemplos](https://img.shields.io/badge/Máquinas-Ejemplos-green?style=for-the-badge&logo=github)](https://github.com/lucasobelia655-cloud/Maquinas-de-Turing-Teoria-de-la-Computacion/tree/main/Ejemplos)
+[![Descargar todo](https://img.shields.io/badge/Descargar_todo-ZIP-lightgrey?style=for-the-badge&logo=github)](https://github.com/lucasobelia655-cloud/Maquinas-de-Turing-Teoria-de-la-Computacion/archive/refs/heads/main.zip)
 
 Simulador de **Máquinas de Turing deterministas de una cinta**, desarrollado en Java para la Unidad 5 de la asignatura **Teoría de la Computación** de la Licenciatura en Ingeniería de Software, UADY Tizimín.
 
