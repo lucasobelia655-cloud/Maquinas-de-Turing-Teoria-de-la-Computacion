@@ -1,5 +1,8 @@
 # Simulador de Máquinas de Turing
 
+[![Ver video en YouTube](https://img.shields.io/badge/Ver_video-YouTube-red?style=for-the-badge&logo=youtube)](https://youtu.be/hwbZ3_vXq3k)
+[![Descargar documento](https://img.shields.io/badge/Documento-PDF-blue?style=for-the-badge&logo=adobeacrobatreader)](Documentacion)
+
 Simulador de **Máquinas de Turing deterministas de una cinta**, desarrollado en Java para la Unidad 5 de la asignatura **Teoría de la Computación** de la Licenciatura en Ingeniería de Software, UADY Tizimín.
 
 El programa permite capturar una máquina por consola, ejecutar una palabra paso a paso y mostrar si fue **ACEPTADA** o **RECHAZADA**, junto con el contenido final de la cinta.
