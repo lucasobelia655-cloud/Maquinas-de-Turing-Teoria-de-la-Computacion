@@ -111,6 +111,10 @@ Movimientos permitidos: `R` (derecha), `L` (izquierda) y `S` (sin movimiento).
     └── video demostrativo o enlace
 ```
 
+## Video demostrativo
+
+[Ver el video en YouTube](https://youtu.be/hwbZ3_vXq3k)
+
 ## Pendientes
 
 1. Agregar el código fuente y comprobar que compile con Java 11 o superior.
