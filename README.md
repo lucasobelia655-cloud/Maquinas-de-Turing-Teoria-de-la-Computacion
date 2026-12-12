@@ -1,77 +1,100 @@
-#Simulador de Máquinas de Turing
-Simulador de Máquinas de Turing deterministas de una cinta, desarrollado en Java para la Unidad 5 de la asignatura Teoría de la Computación de la Licenciatura en Ingeniería de Software, UADY Tizimín.
+# Simulador de Máquinas de Turing
 
-El programa permite capturar una máquina por consola, ejecutar una palabra paso a paso y mostrar si fue ACEPTADA o RECHAZADA, junto con el contenido final de la cinta.
+Simulador de **Máquinas de Turing deterministas de una cinta**, desarrollado en Java para la Unidad 5 de la asignatura **Teoría de la Computación** de la Licenciatura en Ingeniería de Software, UADY Tizimín.
 
-Integrantes
-Blanca del Ángel Ceballos Medina
-Eduardo Alejandro Huerta Gómez
+El programa permite capturar una máquina por consola, ejecutar una palabra paso a paso y mostrar si fue **ACEPTADA** o **RECHAZADA**, junto con el contenido final de la cinta.
 
-Funcionalidades previstas
-Captura por teclado de los elementos de la máquina M = (Q, Σ, Γ, δ, q0, B, F).
-Validación de estados, alfabetos, símbolos, movimientos y transiciones.
-Detección de transiciones repetidas para evitar máquinas no deterministas.
-Ejecución paso a paso con estado actual, cinta y posición del cabezal.
-Movimientos del cabezal a la izquierda (L), derecha (R) o sin movimiento (S).
-Límite de 1,000 pasos para detener posibles ciclos infinitos.
-Menú para analizar otra palabra, capturar otra máquina o salir.
+## Integrantes
 
-Estado actual del repositorio
-La documentación describe la estructura prevista del proyecto, pero actualmente el repositorio contiene únicamente el archivo README.md. Para que las instrucciones de ejecución sean funcionales todavía es necesario agregar el código fuente, el archivo .jar, los ejemplos y la documentación complementaria.
+- Blanca del Ángel Ceballos Medina
+- Eduardo Alejandro Huerta Gómez
 
-Requisitos
-Java 11 o superior.
-Comprobar la instalación con: java -version
+## Funcionalidades
 
-Java puede instalarse desde Eclipse Adoptium.
+- Captura por teclado de los elementos de la máquina `M = (Q, Σ, Γ, δ, q0, B, F)`.
+- Validación de estados, alfabetos, símbolos, movimientos y transiciones.
+- Detección de transiciones repetidas para evitar máquinas no deterministas.
+- Ejecución paso a paso con el estado actual, el contenido de la cinta y la posición del cabezal.
+- Movimientos del cabezal: izquierda (`L`), derecha (`R`) o sin movimiento (`S`).
+- Límite de 1,000 pasos para detener posibles ciclos infinitos.
+- Menú para analizar otra palabra, capturar otra máquina o salir.
 
-Ejecución
-Cuando se agreguen los archivos del proyecto, se podrá ejecutar de alguna de estas formas:
+## Estado actual del repositorio
+
+Actualmente, el repositorio contiene únicamente este archivo `README.md`. Para que las instrucciones de ejecución funcionen, todavía es necesario agregar el código fuente, el archivo `.jar`, los ejemplos y la documentación complementaria.
+
+## Requisitos
+
+- Java 11 o superior.
+
+Comprueba la instalación desde una terminal:
+
+```bash
+java -version
+```
+
+Java puede instalarse desde [Eclipse Adoptium](https://adoptium.net/).
+
+## Cómo ejecutar
+
+### Desde el archivo JAR
+
+```bash
 cd Ejecutable_o_enlace
 java -jar MaquinaTuring.jar
+```
 
-cd Ejecutable_o_enlace
-java -jar MaquinaTuring.jar
+En Windows también se podrá iniciar con doble clic en `Ejecutable_o_enlace/ejecutar.bat`.
 
-Código fuente
-bash
+### Desde el código fuente
+
+```bash
 cd Codigo_fuente
 javac Main.java MT.java
 java Main
+```
 
-Formato de captura
+> Estas instrucciones requieren que los archivos y carpetas indicados estén incluidos en el repositorio.
+
+## Formato de captura
+
 Los datos se introducen en el siguiente orden. Las listas se separan por comas.
 
-#	Dato	Ejemplo
-1	Estados	q0,q1,q2,q3,q4
-2	Alfabeto de entrada	a,b
-3	Alfabeto de cinta, incluyendo el blanco	a,b,X,Y,_
-4	Símbolo blanco	_ o presionar Enter
-5	Estado inicial	q0
-6	Estados de aceptación	q4
-7	Transiciones, una por línea	q0,a,q1,X,R
-La captura de transiciones termina escribiendo fin.
+| # | Dato | Ejemplo |
+|---:|---|---|
+| 1 | Estados | `q0,q1,q2,q3,q4` |
+| 2 | Alfabeto de entrada | `a,b` |
+| 3 | Alfabeto de cinta, incluyendo el blanco | `a,b,X,Y,_` |
+| 4 | Símbolo blanco | `_` o presionar **Enter** |
+| 5 | Estado inicial | `q0` |
+| 6 | Estados de aceptación | `q4` |
+| 7 | Transiciones, una por línea | `q0,a,q1,X,R` |
+
+Para terminar de introducir las transiciones, escribe `fin`.
 
 Cada transición sigue este formato:
 
+```text
 estadoActual,simboloLeido,nuevoEstado,simboloEscrito,movimiento
-Los movimientos válidos son:
+```
 
-R: derecha
-L: izquierda
-S: sin movimiento
-Máquinas de ejemplo previstas
+Movimientos permitidos: `R` (derecha), `L` (izquierda) y `S` (sin movimiento).
 
-Máquinas de ejemplo previstas
-Archivo	Lenguaje o función	Caso aceptado	Caso rechazado
-01_anbn.txt	{ aⁿbⁿ | n ≥ 0 }	aabb	aab
-02_palindromos.txt	Palíndromos sobre {a, b}	abba	ab
-03_suma_unaria.txt	Suma en unario	11+111 → 11111	111
-04_incremento_binario.txt	Incremento de un número binario	1011 → 1100	—
-05_ciclo_infinito.txt	Demostración del límite de pasos	ab	ba
-Estos archivos todavía deben incorporarse a la carpeta Ejemplos.
+## Máquinas de ejemplo propuestas
 
-Estructura esperada
+| Archivo | Lenguaje o función | Caso aceptado | Caso rechazado |
+|---|---|---|---|
+| `01_anbn.txt` | `{ aⁿbⁿ \| n ≥ 0 }` | `aabb` | `aab` |
+| `02_palindromos.txt` | Palíndromos sobre `{a, b}` | `abba` | `ab` |
+| `03_suma_unaria.txt` | Suma en unario | `11+111` → `11111` | `111` |
+| `04_incremento_binario.txt` | Incremento de un número binario | `1011` → `1100` | — |
+| `05_ciclo_infinito.txt` | Demostración del límite de pasos | `ab` | `ba` |
+
+> Los archivos de ejemplo deben agregarse al repositorio antes de poder descargarlos o ejecutarlos.
+
+## Estructura prevista
+
+```text
 ├── README.md
 ├── Codigo_fuente/
 │   ├── Main.java
@@ -81,18 +104,20 @@ Estructura esperada
 │   ├── ejecutar.bat
 │   └── instrucciones.txt
 ├── Ejemplos/
-│   └── *.txt
+│   └── archivos de máquinas de ejemplo (.txt)
 ├── Documentacion/
-│   └── documento-descriptivo.pdf
+│   └── documento descriptivo del proyecto
 └── Video/
-    └── enlace-o-video
+    └── video demostrativo o enlace
+```
 
-    Pendientes recomendados
-Agregar el código fuente y comprobar que compile con Java 11 o superior.
-Incorporar el archivo .jar, el script de Windows y las máquinas de ejemplo.
-Añadir capturas de pantalla o un enlace al video demostrativo.
-Incluir una licencia si el proyecto se publicará para reutilización.
-Revisar los ejemplos ejecutándolos realmente y documentar su salida.
+## Pendientes
+
+1. Agregar el código fuente y comprobar que compile con Java 11 o superior.
+2. Incorporar el archivo `.jar`, el script de Windows y las máquinas de ejemplo.
+3. Añadir capturas de pantalla o un enlace al video demostrativo.
+4. Agregar un archivo `LICENSE` si se desea permitir que otras personas reutilicen el proyecto.
+5. Probar los ejemplos y documentar sus resultados.
 
 
 
