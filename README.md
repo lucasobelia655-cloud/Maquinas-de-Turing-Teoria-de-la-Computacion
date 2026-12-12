@@ -1,7 +1,7 @@
 # Simulador de Máquinas de Turing
 
 [![Ver video en YouTube](https://img.shields.io/badge/Ver_video-YouTube-red?style=for-the-badge&logo=youtube)](https://youtu.be/hwbZ3_vXq3k)
-[![Descargar documento](https://img.shields.io/badge/Documento-PDF-blue?style=for-the-badge&logo=adobeacrobatreader)](Documentacion) [![Abrir documento PDF](https://img.shields.io/badge/Abrir_documento-PDF-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lucasobelia655-cloud/Maquinas-de-Turing-Teoria-de-la-Computacion/raw/main/Documentacion/Proyecto_Teoria_Computacion.pdf)
+[![Descargar documento](https://img.shields.io/badge/Documento-PDF-blue?style=for-the-badge&logo=adobeacrobatreader)](Documentacion) [![Abrir documento PDF].[![Abrir documento PDF](https://img.shields.io/badge/Abrir_documento-PDF-blue?style=for-the-badge&logo=adobeacrobatreader)](PEGA_AQUÍ_EL_ENLACE)
 
 Simulador de **Máquinas de Turing deterministas de una cinta**, desarrollado en Java para la Unidad 5 de la asignatura **Teoría de la Computación** de la Licenciatura en Ingeniería de Software, UADY Tizimín.
 
